@@ -1,6 +1,8 @@
-## 🌐 Socials Links:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mayank-soni-b36a75367) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hello.mayanksoni@gmail.com) 
-
+# 🌐 Socials Links:
+[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:hello.mayanksoni@gmail.com)
+[![Instagram](https://skillicons.dev/icons?i=instagram)](https://instagram.com/)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/mayank-soni-b36a75367)
+[![Twitter](https://skillicons.dev/icons?i=twitter)](https://twitter.com/mayanksoni127)
 # 💻 Tech Stack:
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,html,css,js,py,canva)](https://skillicons.dev)
 # 📊 GitHub Stats:
