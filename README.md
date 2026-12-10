@@ -6,16 +6,6 @@
 # 💻 Tech Stack:
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,html,css,js,py,canva)](https://skillicons.dev)
 # 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=mayanksoni-dev&theme=dark&hide_border=false)<br/>
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mayanksoni27&layout=compact&theme=dark&exclude_repo=repo1,repo2) 
 
-
----
-[![](https://komarev.com/ghpvc/?username=mayanksoni-dev&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayanksoni27/mayanksoni27/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mayanksoni27/mayanksoni27/output/github-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mayanksoni27/mayanksoni27/output/github-snake.svg" />
-</picture>
+![Mayank's GitHub stats](https://github-stats-extended.vercel.app/api?username=mayanksoni27&show_icons=true&theme=dark)
