@@ -5,7 +5,8 @@
 [![Twitter](https://skillicons.dev/icons?i=twitter)](https://twitter.com/mayanksoni127)
 # 💻 Tech Stack:
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,html,css,js,py,canva)](https://skillicons.dev)
-# 📊 GitHub Stats:
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mayanksoni27&layout=compact&theme=dark&exclude_repo=repo1,repo2) 
 
-![Mayank's GitHub stats](https://github-stats-extended.vercel.app/api?username=mayanksoni27&show_icons=true&theme=dark)
+# 📊 GitHub Stats:
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mayanksoni27&layout=compact&theme=dark&v=2)
+
+![Mayank's GitHub stats](https://github-stats-extended.vercel.app/api?username=mayanksoni27&show_icons=true&theme=dark&count_private=true&v=2)
